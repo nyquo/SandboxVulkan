@@ -1,0 +1,11 @@
+proj_add_executable(DummyApp
+    SOURCES
+        main.cpp
+    INCLUDES
+        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
+        $<INSTALL_INTERFACE:include/>
+    LINKS
+        ProjMainLib
+    DEFINITIONS
+    RESSOURCES
+)
